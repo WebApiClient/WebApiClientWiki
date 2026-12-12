@@ -12,8 +12,8 @@ importers:
   .:
     devDependencies:
       mermaid:
-        specifier: ^12.4.0
-        version: 12.4.0
+        specifier: ^12.4.1
+        version: 12.4.1
       npm-check-updates:
         specifier: ^23.1.1
         version: 23.1.1
@@ -22,7 +22,7 @@ importers:
         version: 1.6.4(@algolia/client-search@5.65.0)(@types/node@25.6.0)(lightningcss@1.33.0)(postcss@8.5.34)(qrcode@1.5.4)(sass-embedded@1.107.1)(sass@1.107.1)(search-insights@2.17.3)
       vitepress-plugin-mermaid:
         specifier: ^2.0.17
-        version: 2.0.17(mermaid@12.4.0)(vitepress@1.6.4(@algolia/client-search@5.65.0)(@types/node@25.6.0)(lightningcss@1.33.0)(postcss@8.5.34)(qrcode@1.5.4)(sass-embedded@1.107.1)(sass@1.107.1)(search-insights@2.17.3))
+        version: 2.0.17(mermaid@12.4.1)(vitepress@1.6.4(@algolia/client-search@5.65.0)(@types/node@25.6.0)(lightningcss@1.33.0)(postcss@8.5.34)(qrcode@1.5.4)(sass-embedded@1.107.1)(sass@1.107.1)(search-insights@2.17.3))
       vue:
         specifier: ^3.5.47
         version: 3.5.47
@@ -334,8 +334,8 @@ packages:
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
 
-  '@iconify/utils@3.1.7':
-    resolution: {integrity: sha512-JZHlwdID+dy+lTgbYC8NEC4zeugqeYsc6jewvzb4c58kHauJn+X7rNwQjxz5p2qSjqaEeQoLkCIQ9v/H4PK0/w==}
+  '@iconify/utils@3.1.8':
+    resolution: {integrity: sha512-+O6OVI44LJv3GEgH9SLfRiT0lII6WQtIaoUDj3/likUG8+Dc9DR6Q9UXs3d63wi7bYi+ogAlqZ/L2EhDeebHTA==}
 
   '@jridgewell/sourcemap-codec@1.6.0':
     resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
@@ -665,8 +665,8 @@ packages:
   '@types/d3-scale@4.0.9':
     resolution: {integrity: sha512-dLmtwB8zkAeO/juAMfnV+sItKjlsw2lKdZVVy6LRr0cBmegxSABiLEpGVmSJJ8O08i4+sGR6qQtb6WtuwJdvVw==}
 
-  '@types/d3-selection@3.0.13':
-    resolution: {integrity: sha512-oXz0iHVpWOhurycj7P8KehdevbbwQfdOyYPd6u5TUcrk6ofXeQfY0e4Ow+0/35arZ24gs6ubpjJX0CuZHV5fdw==}
+  '@types/d3-selection@3.0.14':
+    resolution: {integrity: sha512-MNPlh+N6rSlRKvFXYpjof2vI5jplJcKrupkztVPbILLXHGTuP1UruCpAwEFZcfDuV4WBy86dENp6tEhQcfwSEg==}
 
   '@types/d3-shape@3.2.0':
     resolution: {integrity: sha512-kVd74ta9eof3eJOvbNd1vGKS/XERRyQbT26Og63hIsvDO84cjD5gEOhsXf26w3FSoNlPVz84DOFcKv/oou+fMw==}
@@ -1077,8 +1077,8 @@ packages:
   dijkstrajs@1.0.3:
     resolution: {integrity: sha512-qiSlmBq9+BCdCA/L46dw8Uy93mloxsPSbwnm5yrKn2vMPiy8KyAskTF6zuV/j5BMsmOGZDPs7KjU+mjb670kfA==}
 
-  dompurify@3.5.0:
-    resolution: {integrity: sha512-LYC0ZkE8P1V42JsRYTwMdme/2ET8SpOc5AA2eOFjP/IadvRd2fwiT4TVz5vkfy0XUx12aS2UaRkTnfVPNOv9vw==}
+  dompurify@3.5.1:
+    resolution: {integrity: sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==}
 
   elkjs@0.12.2:
     resolution: {integrity: sha512-YC42gyUwsOeKWB/EVTr1abEnNhDEoz+qeLshCBufNW0qrJPcxk+/s1lih4Sbke4BOgjficJGvJ2D9jL/QTC/ew==}
@@ -1177,9 +1177,8 @@ packages:
     resolution: {integrity: sha512-xelSayHH36ZgE7ZWhli7pW34hNbNl8Ojv5KVmkJD4hBdD3th8Tfk9vYasLM+mXWOZhFkgZfxhLSnrwRr4elSSg==}
     engines: {node: '>=0.10.0'}
 
-  katex@0.18.11:
-    resolution: {integrity: sha512-yvyz/2VMKqoho/35Hat5w37wIEdWJ5ElVMidTAlWrxr5uW4aBGsEpveTmKh18/zw08v/7lGswCPon4OhqmqrTA==}
-    deprecated: Accidentally published with breaking changes. Use 0.19.0 instead.
+  katex@0.18.10:
+    resolution: {integrity: sha512-/B6p9eY9DX7aHBfpkHdpirDTZ5QH9xTwL9y837PWuzuv41O5jFdqNQwVQEQsimY0/iVNkwBY4+4hMfhQ7d4Dbw==}
     hasBin: true
 
   khroma@2.1.0:
@@ -1286,8 +1285,8 @@ packages:
   mdast-util-to-hast@13.2.2:
     resolution: {integrity: sha512-l2pnmOuqs+SGLVpTVXnRLQu5v1AzvDe181404fbXzzqObVxrAnnVxapAP27pUwzLBL/ABIkgUhGlPVU7QSvIFg==}
 
-  mermaid@12.4.0:
-    resolution: {integrity: sha512-j2gvsGUFeS/53WdYLl9H5G2YtMZX9G/PlCvV3E5Pf4j5XSnK19DwazU6wki7OTcKeYKed7+qujRDLhy8NV2zBg==}
+  mermaid@12.4.1:
+    resolution: {integrity: sha512-8uCLCSeow+N6CrNzAB54lbNFipC1DOPXZeOTeSlfvJaNUohg0A9eebmJNxs4Ik/OyEDqmF2thvyCzkwkmNnTtg==}
     engines: {node: '>=22.12.0'}
 
   micromark-util-character@2.1.1:
@@ -1342,8 +1341,8 @@ packages:
     resolution: {integrity: sha512-R4nPAVTAU0B9D35/Gk3uJf/7XYbQcyohSKdvAxIRSNghFl4e71hVoGnBNQz9cWaXxO2I10KTC+3jMdvvoKw6dQ==}
     engines: {node: '>=6'}
 
-  package-manager-detector@1.9.0:
-    resolution: {integrity: sha512-zAMfbta9nPA8AKkA4WdmNAT8R8s6Dk0/xwPsqNnRidMFcLo1YkLuPDTgs2f64XdzS8vbLNnoJ+uUIkgbz7oRHA==}
+  package-manager-detector@1.10.0:
+    resolution: {integrity: sha512-FlC7wr4YYRfVyk1E3u3qwi7Vh6qVvPowYkHQSDEoSKCN0o0F7w0TzNfJSBb/1rwEQbU3c96Exx/2vMYiCIx+wQ==}
 
   path-data-parser@0.1.0:
     resolution: {integrity: sha512-NOnmBpt5Y2RWbuv0LMzsayp3lVylAHLPUTut412ZA3l+C4uw4ZVkQbjShYCQ8TCpUMdPapr4YjUqLYD6v68j+w==}
@@ -1610,8 +1609,8 @@ packages:
   tabbable@6.5.2:
     resolution: {integrity: sha512-XgdnB1nGU6KU4VgMnZPaZCx7M1hBrLyEiZYau2G2gq9UT0d7d4FUBlNX7vvPlm/B1vk1PjrzJBx9Lbv4fsqS9g==}
 
-  tinyexec@1.4.0:
-    resolution: {integrity: sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==}
+  tinyexec@1.5.1:
+    resolution: {integrity: sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -1858,8 +1857,8 @@ snapshots:
 
   '@antfu/install-pkg@2.1.0':
     dependencies:
-      package-manager-detector: 1.9.0
-      tinyexec: 1.4.0
+      package-manager-detector: 1.10.0
+      tinyexec: 1.5.1
 
   '@babel/helper-string-parser@7.29.17': {}
 
@@ -2006,7 +2005,7 @@ snapshots:
 
   '@iconify/types@2.0.0': {}
 
-  '@iconify/utils@3.1.7':
+  '@iconify/utils@3.1.8':
     dependencies:
       '@antfu/install-pkg': 2.1.0
       '@iconify/types': 2.0.0
@@ -2208,11 +2207,11 @@ snapshots:
 
   '@types/d3-axis@3.0.6':
     dependencies:
-      '@types/d3-selection': 3.0.13
+      '@types/d3-selection': 3.0.14
 
   '@types/d3-brush@3.0.6':
     dependencies:
-      '@types/d3-selection': 3.0.13
+      '@types/d3-selection': 3.0.14
 
   '@types/d3-chord@3.0.6': {}
 
@@ -2229,7 +2228,7 @@ snapshots:
 
   '@types/d3-drag@3.0.7':
     dependencies:
-      '@types/d3-selection': 3.0.13
+      '@types/d3-selection': 3.0.14
 
   '@types/d3-dsv@3.0.7': {}
 
@@ -2267,7 +2266,7 @@ snapshots:
     dependencies:
       '@types/d3-time': 3.0.4
 
-  '@types/d3-selection@3.0.13': {}
+  '@types/d3-selection@3.0.14': {}
 
   '@types/d3-shape@3.2.0':
     dependencies:
@@ -2281,12 +2280,12 @@ snapshots:
 
   '@types/d3-transition@3.0.9':
     dependencies:
-      '@types/d3-selection': 3.0.13
+      '@types/d3-selection': 3.0.14
 
   '@types/d3-zoom@3.0.9':
     dependencies:
       '@types/d3-interpolate': 3.0.4
-      '@types/d3-selection': 3.0.13
+      '@types/d3-selection': 3.0.14
 
   '@types/d3@7.4.3':
     dependencies:
@@ -2313,7 +2312,7 @@ snapshots:
       '@types/d3-random': 3.0.4
       '@types/d3-scale': 4.0.9
       '@types/d3-scale-chromatic': 3.1.0
-      '@types/d3-selection': 3.0.13
+      '@types/d3-selection': 3.0.14
       '@types/d3-shape': 3.2.0
       '@types/d3-time': 3.0.4
       '@types/d3-time-format': 4.0.3
@@ -2759,7 +2758,7 @@ snapshots:
   dijkstrajs@1.0.3:
     optional: true
 
-  dompurify@3.5.0:
+  dompurify@3.5.1:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
 
@@ -2876,7 +2875,7 @@ snapshots:
       is-extglob: 2.1.1
     optional: true
 
-  katex@0.18.11:
+  katex@0.18.10:
     dependencies:
       commander: 15.1.0
 
@@ -2963,10 +2962,10 @@ snapshots:
       unist-util-visit: 5.2.0
       vfile: 6.0.3
 
-  mermaid@12.4.0:
+  mermaid@12.4.1:
     dependencies:
       '@braintree/sanitize-url': 7.1.2
-      '@iconify/utils': 3.1.7
+      '@iconify/utils': 3.1.8
       '@mermaid-js/parser': 2.0.1
       '@types/d3': 7.4.3
       '@upsetjs/venn.js': 2.0.0
@@ -2978,10 +2977,10 @@ snapshots:
       d3-sankey: 0.12.3
       dagre-d3-es: 7.0.14
       dayjs: 1.11.23
-      dompurify: 3.5.0
+      dompurify: 3.5.1
       elkjs: 0.12.2
       es-toolkit: 1.53.2
-      katex: 0.18.11
+      katex: 0.18.10
       khroma: 2.1.0
       marked: 16.4.2
       roughjs: 4.6.6
@@ -3038,7 +3037,7 @@ snapshots:
   p-try@2.2.0:
     optional: true
 
-  package-manager-detector@1.9.0: {}
+  package-manager-detector@1.10.0: {}
 
   path-data-parser@0.1.0: {}
 
@@ -3306,7 +3305,7 @@ snapshots:
 
   tabbable@6.5.2: {}
 
-  tinyexec@1.4.0: {}
+  tinyexec@1.5.1: {}
 
   tinyglobby@0.2.17:
     dependencies:
@@ -3374,9 +3373,9 @@ snapshots:
       sass: 1.107.1
       sass-embedded: 1.107.1
 
-  vitepress-plugin-mermaid@2.0.17(mermaid@12.4.0)(vitepress@1.6.4(@algolia/client-search@5.65.0)(@types/node@25.6.0)(lightningcss@1.33.0)(postcss@8.5.34)(qrcode@1.5.4)(sass-embedded@1.107.1)(sass@1.107.1)(search-insights@2.17.3)):
+  vitepress-plugin-mermaid@2.0.17(mermaid@12.4.1)(vitepress@1.6.4(@algolia/client-search@5.65.0)(@types/node@25.6.0)(lightningcss@1.33.0)(postcss@8.5.34)(qrcode@1.5.4)(sass-embedded@1.107.1)(sass@1.107.1)(search-insights@2.17.3)):
     dependencies:
-      mermaid: 12.4.0
+      mermaid: 12.4.1
       vitepress: 1.6.4(@algolia/client-search@5.65.0)(@types/node@25.6.0)(lightningcss@1.33.0)(postcss@8.5.34)(qrcode@1.5.4)(sass-embedded@1.107.1)(sass@1.107.1)(search-insights@2.17.3)
     optionalDependencies:
       '@mermaid-js/mermaid-mindmap': 9.3.0
